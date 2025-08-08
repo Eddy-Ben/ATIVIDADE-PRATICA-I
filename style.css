@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  display: flex;
+  background: #f9f9f9;
+}
+
+.sidebar {
+  width: 60px;
+  background: #fff;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  border-right: 1px solid #ddd;
+  height: 100vh;
+}
+
+.icon {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.feed {
+  max-width: 600px;
+  margin: 20px auto;
+  width: 100%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.profile img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.profile h2 {
+  margin-bottom: 4px;
+}
+
+.profile p {
+  color: gray;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.post-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.post-box textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  resize: none;
+  height: 60px;
+  border: 1px solid #ccc;
+}
+
+.post-box button {
+  align-self: flex-start;
+  background: black;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.post {
+  display: flex;
+  gap: 12px;
+  padding: 15px 0;
+  border-top: 1px solid #eee;
+}
+
+.post img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.post h3 {
+  font-size: 16px;
+}
+
+.post span {
+  color: gray;
+  font-weight: normal;
+  font-size: 14px;
+}
+
+.post p {
+  margin: 6px 0;
+}
+
+.info {
+  font-size: 14px;
+  color: gray;
+}
